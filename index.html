@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Empresa Moda LiFer</title>
+<style>
+
+/* ========== ESTILOS INDEX (stylesindex.css) ========== */
+
+/* a) Estilos generales */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f0f4f8;
+    color: #1a2a3a;
+}
+
+/* b) Encabezado */
+header {
+    background-color: #0f2c59;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* c) Menú de navegación */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+/* d) Elementos del menú */
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+/* e) Enlaces del menú */
+nav ul li a {
+    text-decoration: none;
+    color: #e0e6ed;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+/* f) Efecto hover */
+nav ul li a:hover {
+    color: #00a8ff;
+}
+
+/* g) Secciones */
+section {
+    padding: 35px;
+    margin: 25px auto;
+    max-width: 900px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* h) Títulos de las secciones */
+h1, h2 {
+    text-align: center;
+    color: #0f2c59;
+}
+
+/* i) Lista ordenada */
+ol {
+    padding-left: 40px;
+    line-height: 1.6;
+}
+
+/* j) Footer */
+footer {
+    background-color: #0a192f;
+    color: #8892b0;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* ========== ESTILOS CATÁLOGO (stylescatalogo.css) ========== */
+
+.page-catalogo body,
+.catalogo-wrap {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+
+.catalogo-wrap h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.catalogo-wrap h2 {
+    color: #2980b9;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.catalogo-wrap p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.catalogo-wrap hr {
+    border: 0;
+    height: 3px;
+    background: #2980b9;
+    margin: 20px 0;
+}
+
+.catalogo-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+.catalogo-wrap table,
+.catalogo-wrap th,
+.catalogo-wrap td {
+    border: 1px solid #333;
+}
+
+.catalogo-wrap th {
+    background-color: #2980b9;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.catalogo-wrap td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* ========== ESTILOS MISIÓN (stylesmision.css) ========== */
+
+.mision-wrap {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e6f0fa;
+    color: #333;
+}
+
+.mision-wrap h1 {
+    text-align: center;
+    background-color: #1a4e8a;
+    color: white;
+    padding: 20px 10px;
+    margin: 0;
+}
+
+.mision-wrap img {
+    display: block;
+    margin: 20px auto 10px;
+}
+
+.mision-wrap .eslogan {
+    text-align: center;
+    color: #3b73b9;
+    font-style: italic;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+    font-weight: normal;
+}
+
+.mision-wrap hr {
+    border: none;
+    height: 2px;
+    background-color: #cfe2f3;
+    margin: 30px auto;
+    max-width: 800px;
+}
+
+.mision-wrap section {
+    background-color: #ffffff;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.mision-wrap h2 {
+    color: #225ca8;
+    border-left: 6px solid #3c7dc0;
+    padding-left: 10px;
+    margin-top: 0;
+    text-align: left;
+}
+
+.mision-wrap p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.mision-wrap ul {
+    padding-left: 20px;
+}
+
+.mision-wrap li {
+    margin-bottom: 10px;
+}
+
+.mision-wrap li strong {
+    color: #1a4e8a;
+}
+
+.mision-wrap footer {
+    background-color: #1a4e8a;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    padding: 15px 10px;
+    margin-top: 30px;
+}
+
+.mision-wrap footer p {
+    color: white;
+    margin: 4px 0;
+}
+
+/* ========== NAVEGACIÓN ENTRE PÁGINAS ========== */
+
+.page { display: none; }
+.page.active { display: block; }
+
+nav ul li a.active {
+    color: #00a8ff;
+    text-decoration: underline;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Empresa Moda LiFer</h1>
+    <nav>
+        <ul>
+            <li><a href="#" class="active" onclick="return showPage('inicio', this)">Inicio</a></li>
+            <li><a href="#" onclick="return showPage('catalogo', this)">Catálogo</a></li>
+            <li><a href="#" onclick="return showPage('mision', this)">Misión</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ===== PÁGINA INICIO (index1.html) ===== -->
+<div id="inicio" class="page active">
+
+    <section id="inicio-bienvenida">
+        <h2>Bienvenidos a Empresa Moda LiFer</h2>
+        <p>Lujo consciente para tus momentos inolvidables. Alquila diseño, viste futuro.</p>
+    </section>
+
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <ul>
+            <li>Alquiler de Gala: Vestidos para eventos, graduaciones y bodas.</li>
+            <li>Personal Shopper Digital: Asesoría de imagen personalizada vía videollamada.</li>
+            <li>Servicio de Upcycling: Transformamos tus prendas antiguas en piezas modernas.</li>
+        </ul>
+    </section>
+
+    <section id="nosotros">
+        <h2>Acerca de Nosotros</h2>
+        <p>En Moda LiFer creemos que el estilo no debe costar el planeta. Somos una comunidad que promueve la moda circular y el diseño local</p>
+    </section>
+
+    <footer>
+        <p>Contacto: info@empresamolifer.com | Tel: 559-758-4649</p>
+        <p>&copy; 2025 Empresa Moda LiFer. Todos los derechos reservados.</p>
+    </footer>
+
+</div>
+
+<!-- ===== PÁGINA CATÁLOGO (catalogo.html) ===== -->
+<div id="catalogo" class="page">
+<div class="catalogo-wrap">
+
+<h1>Tienda de Ropa "Moda LiFer"</h1>
+<h2>Catálogo de Productos</h2>
+<p>Descubre prendas modernas y cómodas para expresar tu estilo en cualquier ocasión.</p>
+<hr>
+<h2>PRODUCTOS</h2>
+<hr>
+
+<table>
+  <tr>
+    <th>NOMBRE</th>
+    <th>IMAGEN</th>
+    <th>DESCRIPCIÓN</th>
+    <th>PRECIO</th>
+  </tr>
+  <tr>
+    <td>1. Playera casual</td>
+    <td><img src="https://i.pinimg.com/736x/e5/7c/ba/e57cba49668ba521d499a029b39c31a7.jpg" alt="Playera casual" width="150"></td>
+    <td>Playera de algodón, cómoda y fresca para uso diario.</td>
+    <td>$120.00 MXN</td>
+  </tr>
+  <tr>
+    <td>2. Jeans clásicos</td>
+    <td><img src="https://th.bing.com/th/id/OIP.TqJj4ie5Kufkz771e7qLSQHaLG?w=204&h=306&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Jeans clásicos" width="150"></td>
+    <td>Pantalón de mezclilla resistente con corte moderno.</td>
+    <td>$350.00 MXN</td>
+  </tr>
+  <tr>
+    <td>3. Vestido elegante</td>
+    <td><img src="https://th.bing.com/th/id/OIP.H7k6WP3z16eVWKfGiqNZBQHaLH?w=204&h=306&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Vestido elegante" width="150"></td>
+    <td>Vestido ideal para eventos formales y ocasiones especiales.</td>
+    <td>$500.00 MXN</td>
+  </tr>
+  <tr>
+    <td>4. Chaqueta ligera</td>
+    <td><img src="https://th.bing.com/th/id/OIP.v5gRMEHICkTRmrmfv41BCwHaH7?w=208&h=223&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Chaqueta ligera" width="150"></td>
+    <td>Chaqueta moderna perfecta para clima fresco.</td>
+    <td>$420.00 MXN</td>
+  </tr>
+  <tr>
+    <td>5. Tenis urbanos</td>
+    <td><img src="https://item-shopping.c.yimg.jp/i/n/phants_hm4402-a_19_d_20250108214505" alt="Tenis urbanos" width="150"></td>
+    <td>Calzado cómodo y versátil para uso diario.</td>
+    <td>$600.00 MXN</td>
+  </tr>
+</table>
+
+<hr>
+<footer>
+  <p>© 2025 Empresa Moda LiFer - Todos los derechos reservados.</p>
+</footer>
+
+</div>
+</div>
+
+<!-- ===== PÁGINA MISIÓN (mision.html) ===== -->
+<div id="mision" class="page">
+<div class="mision-wrap">
+
+<h1>Donde el estilo cobra vida S.A. de C.V.</h1>
+<img src="https://tse1.mm.bing.net/th/id/OIP.CSxLlua7uCUJsLROU0YXOgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Logo Moda LiFer" height="100" width="300">
+<h2 class="eslogan">"Comodidad con estilo."</h2>
+
+<hr>
+
+<section>
+  <h2>Misión</h2>
+  <p>Brindar a nuestros clientes prendas de vestir de alta calidad, modernas y accesibles, que reflejen su estilo y personalidad, promoviendo al mismo tiempo prácticas responsables con el medio ambiente y un excelente servicio al cliente.</p>
+</section>
+
+<section>
+  <h2>Visión</h2>
+  <p>Ser la marca de moda preferida en México, reconocida por su diseño innovador, compromiso con la sustentabilidad y por inspirar a cada persona a expresar su identidad a través de la ropa.</p>
+</section>
+
+<section>
+  <h2 id="valores">Valores</h2>
+  <ul>
+    <li><strong>Responsabilidad:</strong> Cumplimos con nuestros compromisos, garantizando procesos éticos en la producción y respetando al medio ambiente y a nuestros clientes.</li>
+    <li><strong>Honestidad:</strong> Actuamos con transparencia en nuestros precios, materiales y procesos, generando confianza en cada compra.</li>
+    <li><strong>Calidad:</strong> Ofrecemos prendas duraderas, cómodas y bien confeccionadas, cuidando cada detalle en diseño y fabricación.</li>
+    <li><strong>Creatividad:</strong> Diseñamos ropa innovadora que sigue tendencias y permite a cada persona expresar su estilo único.</li>
+    <li><strong>Cercanía:</strong> Brindamos una atención amable y personalizada, creando una relación cercana y de confianza con nuestros clientes.</li>
+  </ul>
+</section>
+
+<hr>
+
+<footer>
+  <p>© 2025 Empresa Moda LiFer S.A. de C.V. - Todos los derechos reservados.</p>
+  <p>Sanchez Nava Maria Fernanda | Tranquilino Perez Lizbeth</p>
+</footer>
+
+</div>
+</div>
+
+<script>
+  function showPage(pageId, link) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+    document.getElementById(pageId).classList.add('active');
+    link.classList.add('active');
+    window.scrollTo(0, 0);
+    return false;
+  }
+</script>
+
+</body>
+</html>
